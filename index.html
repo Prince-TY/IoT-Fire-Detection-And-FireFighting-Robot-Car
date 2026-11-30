@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Introduction</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f7fb;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0d47a1;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        .repo {
+            text-align: right;
+            padding: 15px 30px;
+        }
+
+        .repo a {
+            text-decoration: none;
+            color: #0d47a1;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #0d47a1;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #1565c0;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .members {
+            background: #eaf2ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .project-image {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        .diagram {
+            width: 80%;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+                padding: 15px;
+            }
+
+            .diagram {
+                width: 100%;
+            }
+
+            .repo {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Fire Detection and Firefighting Robot Car</h1>
+    <p>IoT-Based Robotics Project</p>
+</header>
+
+<div class="repo">
+    <a href="https://github.com/Prince-TY/IoT-Fire-Detection-and-Firefighting-Robot-Car.git">
+        GitHub Repository
+    </a>
+</div>
+
+<div class="container">
+
+    <section class="members">
+        <h2>Project Members</h2>
+        <ul>
+            <li>TWIZEYIMANA Olivier</li>
+            <li>TUYISHIME Prince</li>
+            <li>ISHIMWE Hosiana</li>
+            <li>MURORUNYURWE Solange</li>
+            <li>NKURANGA Charles</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Project Introduction</h2>
+
+        <p>
+            Fire can spread quickly and put people at risk through heat, smoke, and other dangers.
+            This project aims to create a small robot that can help detect fire and demonstrate
+            how technology can be used to respond to fire situations while keeping people away
+            from danger. The robot will be able to detect fire, move around, avoid obstacles,
+            and give warnings using lights and sound. It will also be able to spray a small
+            amount of water to demonstrate how fire can be controlled. The robot will be
+            controlled wirelessly, allowing the user to operate it from a distance. It will be
+            small, easy to carry, and powered by a rechargeable battery. The project will be
+            tested in a safe and controlled environment to check whether it can detect fire
+            and move around without hitting obstacles. This project aims to demonstrate how
+            robots can help improve fire safety and also provide a learning opportunity for
+            students and people interested in technology and robotics.
+        </p>
+    </section>
+
+    <section>
+        <h2>How Our Project Will Look!</h2>
+        <img src="CA.webp" alt="Firefighting Robot Car" class="project-image">
+    </section>
+
+    <section>
+        <h2>Objectives</h2>
+
+        <h3>1. Main Objective</h3>
+        <p>
+            To design and build an ESP32-based firefighting robot car that can be remotely
+            controlled, detect flames, respond to obstacles, provide warnings, operate a
+            small water pump, and report its status through an IoT dashboard.
+        </p>
+
+        <h3>2. Specific Objectives</h3>
+        <ul>
+            <li>Construct a mobile robot using a chassis, DC motors, wheels, and a suitable motor driver.</li>
+            <li>Integrate a flame sensor to detect visible flames within its sensing limits.</li>
+            <li>Use an ultrasonic sensor to measure obstacle distance and stop the robot when necessary.</li>
+            <li>Build a handheld controller with five buttons: Forward, Backward, Left, Right, and Stop.</li>
+            <li>Establish wireless communication between the remote and robot using ESP-NOW.</li>
+            <li>Use red, green, and yellow LEDs with a buzzer to indicate system conditions.</li>
+            <li>Control a small water pump through a suitable electronic driver.</li>
+            <li>Develop an Adafruit IO dashboard for displaying available sensor readings and robot status.</li>
+            <li>Test and evaluate wireless range, flame detection, obstacle response, and pump operation.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>System Design and Operation</h2>
+
+        <p>The project will use two ESP32 development boards.</p>
+
+        <ul>
+            <li>
+                <strong>Handheld remote:</strong> Reads five push-buttons and transmits
+                movement commands to the robot using ESP-NOW.
+            </li>
+
+            <li>
+                <strong>Robot controller:</strong> Receives commands, reads the sensors,
+                controls the motors and pump, and operates the warning indicators.
+            </li>
+
+            <li>
+                <strong>IoT monitoring:</strong> Sends selected sensor readings and operating
+                states to Adafruit IO over Wi-Fi when internet connectivity is available.
+            </li>
+        </ul>
+
+        <p>
+            Local remote control will not require a Wi-Fi router or internet connection.
+            Online monitoring, however, will require suitable Wi-Fi access.
+        </p>
+    </section>
+
+    <section>
+        <h2>System Full Block Diagram</h2>
+        <img src="block diagram.png" alt="System Block Diagram" class="diagram">
+    </section>
+
+</div>
+
+<footer>
+    <p>FireBot IoT Project &copy; 2026</p>
+</footer>
+
+</body>
+</html>
