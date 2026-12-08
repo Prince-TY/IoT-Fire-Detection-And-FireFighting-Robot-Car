@@ -1,5 +1,5 @@
 
-int touchSensor = 25;
+int touchSensor = 24;
 
 int led1 =12;
 int led2 =22;
